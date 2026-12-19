@@ -21,10 +21,20 @@
   "Close-up of a handwritten note in the boy's gloved hands in the snow, the boy looking worried. Camera pushes in slowly."
  ],
  "sfx": [
-  "footsteps crunching on snow, cheerful whistle", "packing snow, sneaky teenage giggles", "snowball whoosh",
-  "snowballs thudding, kid gasp", "snowballs smacking a car door", "light idea chime",
-  "sneaky tiptoe in snow", "snow rumbling, growing rolling sound", "huge rolling snowball rumble, whoosh",
-  "two teenagers gasp, tension riser", "huge comedic snow crash, poof", "mailbox creak, paper unfolding",
+  "footsteps crunching on snow, cheerful whistle",
+  "packing snow, sneaky teenage giggles",
+  "snowball whoosh",
+  "snowballs thudding, kid gasp",
+  "snowballs smacking a car door",
+  "light idea chime",
+  "sneaky tiptoe in snow",
+  "snow rumbling, growing rolling sound",
+  "huge rolling snowball rumble, whoosh",
+  "two teenagers gasp, tension riser",
+  "huge comedic snow crash, poof",
+  "mailbox creak, paper unfolding",
   "ominous low drum hit and wind, suspense sting"
- ]
+ ],
+ "keyframes": true,
+ "keep": "Keep the same small boy with the red beanie, green puffer jacket and blue scarf, and the same two teenage bullies in black puffer jackets and grey beanies, with exactly the same faces and clothes. Show only the characters the new scene mentions. No dogs or other animals unless the scene mentions them."
 }

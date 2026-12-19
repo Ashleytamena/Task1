@@ -36,7 +36,21 @@ for i, prompt in enumerate(story['scenes'], 1):
     if os.path.exists(clip): continue
     if made >= max_new: print('stopping: max clips for this run'); break
     src = start if i == 1 else f'{W}/last{i-1:02d}.png'
-    if i > 1 and not os.path.exists(src):
+    if i > 1 and story.get('keyframes'):
+        # fresh key frame per scene, edited from the series reference so the cast never drifts
+        src = f'{W}/key{i:02d}.png'
+        if not os.path.exists(src):
+            from gradio_client import handle_file
+            ref = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), story['reference'])
+            kc = Client('black-forest-labs/FLUX.1-Kontext-Dev', verbose=False, token=PH)
+            try:
+                r, _ = kc.predict(handle_file(ref), story['keep'] + ' Change the scene: ' + prompt + ' ' + story['style'],
+                                  0, True, 2.5, 20, api_name='/infer')
+            except Exception as e:
+                print(f'key frame {i} failed: {e}'); break
+            run('ffmpeg', '-y', '-v', 'error', '-i', r['path'] if isinstance(r, dict) else r, '-vf',
+                'scale=576:1024:force_original_aspect_ratio=increase,crop=576:1024', src)
+    elif i > 1 and not os.path.exists(src):
         run('ffmpeg', '-y', '-v', 'error', '-sseof', '-0.1', '-i', f'{W}/clip{i-1:02d}.mp4', '-update', '1', '-frames:v', '1', src)
     wan = wan or Client('prithivMLmods/Wan2.2-Fast', verbose=False, token=PH)
     b64 = 'data:image/png;base64,' + base64.b64encode(open(src, 'rb').read()).decode()

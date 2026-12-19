@@ -33,5 +33,8 @@
   "happy chime sparkle",
   "ominous low drum hit and wind, suspense sting"
  ],
- "end_text": "This isn't over... Part 2 next"
+ "end_text": "This isn't over... Part 2 next",
+ "keyframes": true,
+ "keep": "Keep the same small boy with the red beanie, green puffer jacket and blue scarf, and the same two teenage bullies in black puffer jackets and grey beanies, with exactly the same faces and clothes. Show only the characters the new scene mentions. No dogs or other animals unless the scene mentions them.",
+ "reference": "snow_kid/reference.png"
 }
