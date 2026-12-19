@@ -35,7 +35,7 @@ for i, prompt in enumerate(story['scenes'], 1):
     wan = wan or Client('prithivMLmods/Wan2.2-Fast', verbose=False, token=PH)
     b64 = 'data:image/png;base64,' + base64.b64encode(open(src, 'rb').read()).decode()
     try:
-        r = wan.predict(b64, story['style'] + ' ' + prompt, 6, 'blurry, low quality, distorted, deformed, static, text, watermark',
+        r = wan.predict(b64, story['style'] + ' ' + prompt, 6, story.get('negative', 'blurry, low quality, distorted, deformed, static, text, watermark, black dots, dark specks, dark particles, floating spots, smeared motion blur'),
                         5.0, 1.0, 1.0, 42, True, api_name='/generate_video')
     except Exception as e:
         print(f'clip {i} failed: {e}'); break           # usually the daily free GPU limit -> resume tomorrow
