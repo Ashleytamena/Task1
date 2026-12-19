@@ -1,0 +1,36 @@
+{
+ "series": "Snow Kid",
+ "cast": {
+  "Milo": "a small boy about 9 years old with a red beanie, green puffer jacket and blue scarf",
+  "Brick": "a tall teenage bully about 15 with a black puffer jacket and grey beanie, broad shoulders",
+  "Dex": "a skinny teenage bully about 15 with a black puffer jacket and grey beanie, sly grin"
+ },
+ "rules": "Each episode: 13 clips (about 66 s). Starts with a 1-line recap hook, ends on a cliffhanger. Caption ends with 'Part N'. Same cast description word for word in every prompt.",
+ "episodes": [
+  {"n":1,"title":"The Sled Escape","file":"../sled_escape.json","outline":"Brick and Dex steal Milo's sled. Milo races them down the hill on a cardboard box, and they crash into a giant snowman. Cliffhanger: as Milo walks off, Brick, covered in snow, whispers 'This isn't over.'"},
+  {"n":2,"title":"The Snowball Ambush","outline":"Brick and Dex build a snowball fort and ambush Milo on his way home. Milo hides behind a parked car and rolls one giant snowball that flattens their fort. Cliffhanger: a note in Milo's mailbox: 'Tomorrow. The frozen pond. Come alone.'"},
+  {"n":3,"title":"The Frozen Pond","outline":"The bullies challenge Milo to a skating race across the pond. Milo notices the thin-ice sign they hid, warns them, and they ignore it. They fall through into knee-deep icy water. Cliffhanger: Milo's lucky red beanie is missing."},
+  {"n":4,"title":"The Stolen Beanie","outline":"Dex wears Milo's red beanie around the neighborhood to taunt him. Milo tracks the footprints and swaps it for one full of itching powder. Cliffhanger: Brick finds Milo's house key in the snow."},
+  {"n":5,"title":"The Locked Door","outline":"The bullies lock Milo out in the cold. Milo climbs in through the doggy door, sets a trap, and they slip on a sheet of ice at the door. Cliffhanger: Milo's little sister has seen everything and wants in."},
+  {"n":6,"title":"The Snowman Army","outline":"Milo and his sister build an army of snowmen in the park. Brick and Dex knock them down, but one 'snowman' is Milo in disguise, and he jumps out and scares them into a hedge. Cliffhanger: a big snowplow rumbles toward the park."},
+  {"n":7,"title":"The Snowplow","outline":"The bullies dare Milo to stand in the plow's path. Milo tricks them into the plow's snow pile, and they're buried up to their necks. Cliffhanger: the plow driver hands Milo a mysterious map."},
+  {"n":8,"title":"The Treasure Map","outline":"The map leads to the old ice-fishing shack. The bullies steal the map and race ahead, but Milo takes the shortcut. Cliffhanger: inside the shack, something big is moving under a tarp."},
+  {"n":9,"title":"The Thing in the Shack","outline":"The bullies scream and run. Under the tarp is a lost husky puppy. Milo adopts him and names him Pepper. Cliffhanger: a 'LOST DOG - REWARD' poster shows up with Pepper's face."},
+  {"n":10,"title":"The Reward","outline":"Brick and Dex try to snatch Pepper to claim the reward. Pepper leads them on a chase into a frozen car wash. Cliffhanger: the poster's phone number belongs to Brick's grandpa."},
+  {"n":11,"title":"Grandpa's Dog","outline":"Milo returns Pepper to Brick's grandpa, who scolds Brick in front of everyone. Brick swears revenge. Cliffhanger: the town's big Christmas sled race is announced."},
+  {"n":12,"title":"Race Day Sabotage","outline":"Dex loosens the runners on Milo's sled the night before. Milo catches it on his doorbell camera. Cliffhanger: Milo smiles and says 'Let them think it worked.'"},
+  {"n":13,"title":"The Big Race","outline":"Race day. Milo swaps sleds at the last second, so the bullies' sled falls apart halfway down. Milo wins the trophy. Cliffhanger: a stranger in a dark coat steals the trophy and every present under the town Christmas tree."},
+  {"n":14,"title":"The Present Thief","outline":"The whole town is upset. Milo sees the thief's van and footprints in the snow. Cliffhanger: the footprints lead straight to Brick and Dex's hangout."},
+  {"n":15,"title":"Framed","outline":"Everyone blames the bullies. Milo notices the boot size is too big for them. Cliffhanger: Brick, for the first time, says 'Kid... help us.'"},
+  {"n":16,"title":"Unlikely Team","outline":"Milo, Brick and Dex agree to a truce and form a plan. Pepper sniffs the thief's dropped scarf. Cliffhanger: the trail leads to the abandoned ski lodge on the hill."},
+  {"n":17,"title":"The Ski Lodge","outline":"The trio sneak into the dark lodge and see the presents piled inside. Dex sneezes. Cliffhanger: the lights flick on, and the thief is standing right behind them."},
+  {"n":18,"title":"The Escape Run","outline":"The three escape down the slope on lunch trays while the thief chases them on a snowmobile. Cliffhanger: Milo drops the van keys he grabbed."},
+  {"n":19,"title":"The Snowball Trap","outline":"The team rebuilds the snowball fort from episode 2, now aimed at the thief. Brick's throwing arm finally does something good. Cliffhanger: the thief grabs Pepper as a hostage."},
+  {"n":20,"title":"Save Pepper","outline":"Milo creates a distraction, Dex unties Pepper, and Brick tackles the thief into a snowbank. Cliffhanger: the thief escapes in the van with all the presents."},
+  {"n":21,"title":"The Chase","outline":"The kids borrow the plow driver's help from episode 7. The plow blocks the road, and the van spins into a ditch. Cliffhanger: the van is empty. Where are the presents?"},
+  {"n":22,"title":"The Decoy","outline":"Milo works out the presents are still at the lodge. The van was a decoy. The trio race back up the hill at night. Cliffhanger: the lodge is on fire."},
+  {"n":23,"title":"The Rescue","outline":"The bullies hesitate, then go in with Milo. They carry the presents out through the smoke as fire trucks arrive. Cliffhanger: Brick is still inside."},
+  {"n":24,"title":"Hero","outline":"Milo and Pepper go back in and pull Brick out just in time. The police catch the thief at the bus station. Cliffhanger: the mayor calls all three boys to the town square."},
+  {"n":25,"title":"Snow Kid","outline":"The mayor gives Milo, Brick and Dex medals and the trophy back. Brick hands Milo a brand-new sled. Final shot: all three race down the hill together, laughing, as fireworks go off. 'The End... or is it?'"}
+ ]
+}

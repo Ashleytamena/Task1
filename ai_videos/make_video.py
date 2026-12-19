@@ -18,9 +18,15 @@ def run(*a): subprocess.run(a, check=True, capture_output=True)
 # 1. starting picture
 start = f'{W}/start.png'
 if not os.path.exists(start):
-    c = Client('black-forest-labs/FLUX.1-schnell', verbose=False, token=PH)
-    r, _ = c.predict(story['start_image'], 0, True, 576, 1024, 4, api_name='/infer')
-    run('ffmpeg', '-y', '-v', 'error', '-i', r['path'] if isinstance(r, dict) else r, start)
+    if story.get('reference'):   # series: edit the shared character picture so faces stay the same
+        from gradio_client import handle_file
+        ref = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), story['reference'])
+        c = Client('black-forest-labs/FLUX.1-Kontext-Dev', verbose=False, token=PH)
+        r, _ = c.predict(handle_file(ref), story['start_image'], 0, True, 2.5, 20, api_name='/infer')
+    else:
+        c = Client('black-forest-labs/FLUX.1-schnell', verbose=False, token=PH)
+        r, _ = c.predict(story['start_image'], 0, True, 576, 1024, 4, api_name='/infer')
+    run('ffmpeg', '-y', '-v', 'error', '-i', r['path'] if isinstance(r, dict) else r, '-vf', 'scale=576:1024:force_original_aspect_ratio=increase,crop=576:1024', start)
     print('picture done')
 
 # 2. clips, each starting from the last frame of the one before
@@ -73,11 +79,19 @@ for i, fx in enumerate(story.get('sfx', []), 1):
 # 4. join: 1080x1920, 30fps, hook title on first 3.5 s, audio mixed
 lst = f'{W}/list.txt'
 open(lst, 'w').write(''.join(f"file 'clip{i:02d}.mp4'\n" for i in range(1, n + 1)))
-import re
-title = re.sub(r'[^\u0000-\u24ff]', '', story['hook']).strip()
-title = title.replace("'", "\u2019").replace(':', '\\:')
-vf = (f"scale=1080:1920:flags=lanczos,fps=30,drawtext=fontfile={FONT}:text='{title}':fontsize=64:fontcolor=white:"
-      f"borderw=6:bordercolor=black:x=(w-text_w)/2:y=h*0.12:enable='lt(t,3.5)'")
+import re, textwrap
+def card(text, y, start, end, size):
+    """Centered text, wrapped to fit 1080 px, shown from start to end seconds."""
+    text = re.sub(r'[^\u0000-\u24ff]', '', text).strip()
+    out = ''
+    for j, line in enumerate(textwrap.wrap(text, 24)):
+        line = line.replace("'", "\u2019").replace(':', '\\:').replace(',', '\\,')
+        out += (f",drawtext=fontfile={FONT}:text='{line}':fontsize={size}:fontcolor=white:borderw=6:bordercolor=black:"
+                f"x=(w-text_w)/2:y={y}+{j}*{int(size*1.25)}:enable='between(t,{start},{end})'")
+    return out
+vf = 'scale=1080:1920:flags=lanczos,fps=30' + card(story['hook'], 230, 0, 3.5, 66)
+if story.get('end_text'):   # cliffhanger card over the last 3 s
+    vf += card(story['end_text'], 1480, total - 3, total, 62)
 inputs = ['-f', 'concat', '-safe', '0', '-i', lst]; mix = []; k = 1
 if os.path.exists(music): inputs += ['-i', music]; mix.append(f'[{k}:a]volume=0.55[a{k}]'); k += 1
 for i in range(1, n + 1):

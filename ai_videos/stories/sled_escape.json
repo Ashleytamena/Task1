@@ -1,6 +1,6 @@
 {
  "name": "Sled_Escape",
- "hook": "They stole his sled… BIG mistake 🛷",
+ "hook": "Snow Kid Part 1: They stole his sled…",
  "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, snowy suburban hill at dusk, soft white snowflakes falling.",
  "start_image": "Photorealistic cinematic vertical photo, snowy suburban hill at dusk. A small boy about 9 years old with a red beanie, green puffer jacket and blue scarf stands at the top of the hill holding a wooden sled, looking worried. Behind him two teenage bullies about 15 years old in black puffer jackets and grey beanies smirk. Soft blue winter light, falling snow, high detail.",
  "scenes": [
@@ -16,7 +16,7 @@
   "The bullies' sled crashes straight into the giant snowman, which explodes into a cloud of snow.",
   "The two bullies sit dazed and covered head to toe in snow, a carrot sticking out of one beanie.",
   "The boy in the red beanie picks up his wooden sled from the snow beside the bullies and smiles.",
-  "The boy in the red beanie walks away pulling his sled, turns and winks at the camera."
+  "The tall teenage bully in the black puffer jacket and grey beanie sits in the snow, covered head to toe, glaring after the boy and slowly clenching his fist. Camera pushes in on his angry face."
  ],
  "sfx": [
   "footsteps crunching on snow, sneaky",
@@ -31,6 +31,7 @@
   "huge comedic bass boom impact into deep snow, poof",
   "cartoon dizzy birds tweeting",
   "happy chime sparkle",
-  "upbeat victory sting"
- ]
+  "ominous low drum hit and wind, suspense sting"
+ ],
+ "end_text": "This isn't over... Part 2 next"
 }

@@ -1,0 +1,30 @@
+{
+ "name": "Snow_Kid_Part_2",
+ "hook": "Snow Kid Part 2: The bullies want revenge...",
+ "end_text": "Tomorrow. The frozen pond. Come alone. Part 3 next",
+ "reference": "reference.png",
+ "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, snowy suburban street at dusk, soft white snowflakes falling.",
+ "start_image": "Keep the same boy with the red beanie, green puffer jacket and blue scarf, and the same two teenage bullies in black puffer jackets and grey beanies, with the same faces and clothes. Change the scene: the boy walks alone along a snowy suburban sidewalk at dusk with his backpack, smiling. In the background, the two bullies crouch behind a wall of snow, making snowballs. Vertical portrait framing, photorealistic.",
+ "scenes": [
+  "The small boy in the red beanie, green puffer jacket and blue scarf walks home along the snowy sidewalk, happy, swinging his backpack.",
+  "Behind a big wall of snow, the two teenage bullies in black puffer jackets and grey beanies stack a pile of snowballs and grin at each other.",
+  "The tall bully in the black puffer jacket and grey beanie stands up and hurls a snowball toward the camera.",
+  "The boy in the red beanie ducks just in time as snowballs fly over his head, and he dives behind a parked red car.",
+  "Snowballs smash against the side of the red car while the boy in the red beanie crouches behind it, thinking.",
+  "The boy in the red beanie looks up the sloped street and sees a huge pile of fresh snow at the top. He smiles.",
+  "The boy in the red beanie sneaks up the snowy slope behind parked cars, staying low.",
+  "At the top of the slope the boy in the red beanie pushes and rolls a snowball that grows bigger and bigger.",
+  "A giant snowball as tall as a person rolls down the snowy street, picking up speed.",
+  "The two teenage bullies peek over their snow wall and their eyes go wide as the giant snowball rolls toward them.",
+  "The giant snowball smashes through the snow wall and buries both bullies in a big cloud of snow.",
+  "The boy in the red beanie arrives home and opens his mailbox, finding a folded note. He reads it and his smile disappears.",
+  "Close-up of a handwritten note in the boy's gloved hands in the snow, the boy looking worried. Camera pushes in slowly."
+ ],
+ "sfx": [
+  "footsteps crunching on snow, cheerful whistle", "packing snow, sneaky teenage giggles", "snowball whoosh",
+  "snowballs thudding, kid gasp", "snowballs smacking a car door", "light idea chime",
+  "sneaky tiptoe in snow", "snow rumbling, growing rolling sound", "huge rolling snowball rumble, whoosh",
+  "two teenagers gasp, tension riser", "huge comedic snow crash, poof", "mailbox creak, paper unfolding",
+  "ominous low drum hit and wind, suspense sting"
+ ]
+}
