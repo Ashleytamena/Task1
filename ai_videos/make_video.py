@@ -21,8 +21,14 @@ if not os.path.exists(start):
     if story.get('reference'):   # series: edit the shared character picture so faces stay the same
         from gradio_client import handle_file
         ref = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), story['reference'])
-        c = Client('black-forest-labs/FLUX.1-Kontext-Dev', verbose=False, token=PH)
-        r, _ = c.predict(handle_file(ref), story['start_image'], 0, True, 2.5, 20, api_name='/infer')
+        try:
+            c = Client('black-forest-labs/FLUX.1-Kontext-Dev', verbose=False, token=PH)
+            r, _ = c.predict(handle_file(ref), story['start_image'], 0, True, 2.5, 20, api_name='/infer')
+        except Exception as e:
+            print('start picture: Kontext failed, using FLUX text instead')
+            c = Client('black-forest-labs/FLUX.1-schnell', verbose=False, token=PH)
+            r, _ = c.predict('Photorealistic cinematic vertical photo. ' + story.get('cast', '') + ' ' + story['start_image'],
+                             0, True, 576, 1024, 4, api_name='/infer')
     else:
         c = Client('black-forest-labs/FLUX.1-schnell', verbose=False, token=PH)
         r, _ = c.predict(story['start_image'], 0, True, 576, 1024, 4, api_name='/infer')
