@@ -57,7 +57,7 @@ for b, beat in enumerate(story['beats'], 1):
         wan = wan or Client('prithivMLmods/Wan2.2-Fast', verbose=False, token=PH)
         img = 'data:image/png;base64,' + base64.b64encode(open(src, 'rb').read()).decode()
         try:
-            r = wan.predict(img, story['style'] + ' ' + story['cast'] + ' ' + prompt, 6,
+            r = wan.predict(img, story['style'] + ' ' + prompt, 6,
                             'blurry, low quality, distorted, deformed, static, text, watermark, black dots, dark specks, '
                             'floating spots, smeared motion blur, extra people, morphing faces', 5.0, 1.0, 1.0, 42, True,
                             api_name='/generate_video')

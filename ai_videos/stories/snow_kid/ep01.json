@@ -7,32 +7,46 @@
  "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, steady camera, snowy hill in a suburban neighborhood at dusk, gentle snowfall.",
  "location": "Place everyone at the top of a wide snowy sledding hill in a quiet neighborhood at dusk, with a big snowman standing at the bottom of the slope in the distance.",
  "beats": [
-  {"shot": "The boy in the red beanie stands at the top of the snowy hill holding his wooden sled, smiling proudly.",
+  {
+   "shot": "The boy in the red beanie stands at the top of the snowy hill holding his wooden sled, smiling proudly.",
    "more": "The camera slowly pushes in on the boy's happy face as snow falls.",
    "say": "Milo had the best sled on the whole street.",
-   "sfx": "gentle winter wind, kids playing in the distance"},
-  {"shot": "The tall teenage bully grabs the wooden sled out of the boy's hands and lifts it high over his head, laughing.",
+   "sfx": "gentle winter wind, kids playing in the distance"
+  },
+  {
+   "shot": "The tall teenage bully grabs the wooden sled out of the boy's hands and lifts it high over his head, laughing.",
    "more": "The skinny teenage bully points at the small boy and laughs while the tall one holds the sled up.",
    "say": "Until Brick and Dex decided it was theirs.",
-   "sfx": "teenagers laughing mockingly, sled being yanked"},
-  {"shot": "Close-up of the small boy in the red beanie looking upset, then glancing down at a flattened cardboard box lying in the snow.",
+   "sfx": "teenagers laughing mockingly, sled being yanked"
+  },
+  {
+   "shot": "Close-up of the small boy in the red beanie looking upset, then glancing down at a flattened cardboard box lying in the snow.",
    "more": "The boy picks up the flat cardboard box and a sly smile spreads across his face.",
    "say": "Milo didn't cry. He found a cardboard box... and an idea.",
-   "sfx": "cardboard rustling, light idea chime"},
-  {"shot": "The two teenage bullies sit together on the wooden sled at the edge of the slope and push off, grinning.",
-   "more": "The two bullies slide fast down the snowy hill on the wooden sled, snow spraying behind them.",
+   "sfx": "cardboard rustling, light idea chime"
+  },
+  {
+   "shot": "Remove the small boy completely. Only the two teenagers in black jackets and grey beanies are in the picture, sitting together on a wooden sled at the edge of the snowy slope, pushing off and grinning. No child, no red beanie.",
+   "more": "The two teenagers slide fast down the snowy hill on the wooden sled, snow spraying behind them. No one else.",
    "say": "The bullies took off down the hill.",
-   "sfx": "sled whooshing fast over snow"},
-  {"shot": "The small boy in the red beanie lies on the flat cardboard box and slides down the icy side of the hill, grinning.",
+   "sfx": "sled whooshing fast over snow"
+  },
+  {
+   "shot": "The small boy in the red beanie lies on the flat cardboard box and slides down the icy side of the hill, grinning.",
    "more": "The boy speeds down the slope on the cardboard box, wind in his face, laughing.",
    "say": "But Milo knew a shortcut. The icy side.",
-   "sfx": "fast slide on ice, kid laughing, wind rushing"},
-  {"shot": "At the bottom of the hill, the two teenage bullies lie tangled in a broken pile of snow where the big snowman used to be, covered in snow, a carrot on one beanie.",
-   "more": "The small boy in the red beanie walks over, picks up his wooden sled from beside the dazed bullies and grins.",
+   "sfx": "fast slide on ice, kid laughing, wind rushing"
+  },
+  {
+   "shot": "Remove the small boy completely. Only the two teenagers in black jackets and grey beanies, lying on their backs in the snow next to a broken toppled snowman, covered in snow, with a wooden sled beside them. No child, no red beanie.",
+   "more": "The two dazed teenagers sit up slowly in the snow, shaking snow off their heads, a carrot stuck on one beanie.",
    "say": "They went straight through Mrs. Parker's giant snowman. Milo took his sled back.",
-   "sfx": "big comedic snow crash, poof, then cartoon dizzy birds"},
-  {"shot": "Close-up of the tall teenage bully, covered head to toe in snow, glaring and slowly clenching his fist. The camera pushes in on his angry face.",
+   "sfx": "big comedic snow crash, poof, then cartoon dizzy birds"
+  },
+  {
+   "shot": "Close-up of the tall teenage bully, covered head to toe in snow, glaring and slowly clenching his fist. The camera pushes in on his angry face.",
    "say": "But Brick wasn't laughing.",
-   "sfx": "ominous low drum hit and wind"}
+   "sfx": "ominous low drum hit and wind"
+  }
  ]
 }
