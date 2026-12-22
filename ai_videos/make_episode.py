@@ -49,7 +49,10 @@ for b, beat in enumerate(story['beats'], 1):
         if k == 0:
             src = f'{W}/key{b:02d}.png'
             if not os.path.exists(src):
-                try: edit(loc, KEEP + 'New moment: ' + beat['shot'], src)
+                base, extra = loc, ''
+                if beat.get('from_reference'):   # bully-only shots: the location picture may not contain them
+                    base = os.path.join(here, story['reference']); extra = ' ' + story['location'] + ' ' + story['style']
+                try: edit(base, KEEP.replace(', and keep the same place, light and weather', '') + 'New moment: ' + beat['shot'] + extra, src)
                 except Exception as e: print(f'key frame {b} failed: {str(e)[:120]}'); sys.exit(2)
         else:
             src = f'{W}/b{b:02d}_0_last.png'
@@ -130,7 +133,7 @@ for b, beat in enumerate(story['beats'], 1):
         vf += card(beat['say'], 1380, max(s0, 3.0 if b == 1 else s0), s0 + dur(f) + 0.3, 54, box=True)
     f = f'{W}/sfx{b:02d}.mp3'
     if os.path.exists(f):
-        d = int(starts[b - 1] * 1000); inputs += ['-i', f]; mix.append(f'[{k}:a]adelay={d}|{d},volume=0.6[a{k}]'); k += 1
+        d = int((starts[b - 1] + beat.get('sfx_at', 0)) * 1000); inputs += ['-i', f]; mix.append(f'[{k}:a]adelay={d}|{d},volume=0.6[a{k}]'); k += 1
 if story.get('end_text'):
     vf += card(story['end_text'], 760, total - 2.5, total, 62)
 out = f'{W}/{story["name"]}.mp4'

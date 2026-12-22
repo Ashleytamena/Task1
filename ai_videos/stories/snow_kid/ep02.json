@@ -7,32 +7,48 @@
  "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, steady camera, quiet snowy suburban street at dusk, gentle snowfall.",
  "location": "Move everyone to a quiet snowy suburban street at dusk, with a parked red car, a mailbox and a low wall of packed snow.",
  "beats": [
-  {"shot": "Only the small boy in the red beanie, walking along the snowy sidewalk with a backpack, smiling. Remove the two teenagers completely.",
+  {
+   "shot": "Only the small boy in the red beanie, walking along the snowy sidewalk with a backpack, smiling. Remove the two teenagers completely.",
    "more": "The boy keeps walking toward the camera, happily kicking at the snow.",
    "say": "Milo thought it was over. It was not.",
-   "sfx": "footsteps crunching on snow, cheerful whistling"},
-  {"shot": "Remove the small boy completely. Only the two teenagers crouch behind the low snow wall, packing snowballs and grinning at each other.",
+   "sfx": "footsteps crunching on snow, cheerful whistling"
+  },
+  {
+   "shot": "Remove the small boy with the red beanie completely. Keep only the two tall teenagers in black puffer jackets and grey beanies, crouching behind a low wall of packed snow, holding snowballs and grinning at each other. No child, no red hats.",
    "more": "The tall teenager holds up a big snowball and smirks while the other one laughs quietly.",
    "say": "Brick and Dex had been waiting behind a wall all afternoon.",
-   "sfx": "packing snow, sneaky giggles"},
-  {"shot": "Close-up of the small boy in the red beanie, eyes wide in surprise as snow splashes against his shoulder.",
+   "sfx": "packing snow, sneaky giggles",
+   "from_reference": true
+  },
+  {
+   "shot": "Close-up of the small boy in the red beanie, eyes wide in surprise as snow splashes against his shoulder.",
    "more": "The boy ducks down as bits of snow fly past his head.",
    "say": "The first snowball almost took his hat off.",
-   "sfx": "snowball whoosh and splat, kid gasps"},
-  {"shot": "The small boy crouches behind the parked red car, hiding, peeking over the hood. Remove the two teenagers.",
+   "sfx": "snowball whoosh and splat, kid gasps"
+  },
+  {
+   "shot": "The small boy crouches behind the parked red car, hiding, peeking over the hood. Remove the two teenagers.",
    "more": "The boy looks up thoughtfully and a sly smile slowly spreads across his face.",
    "say": "Hiding behind a car, he noticed something. Fresh snow, right above them.",
-   "sfx": "snowballs thudding on a car, light idea chime"},
-  {"shot": "The small boy in the red beanie pushes a very large snowball with both hands, determined. Remove the two teenagers.",
+   "sfx": "snowballs thudding on a car, light idea chime"
+  },
+  {
+   "shot": "The small boy in the red beanie pushes a very large snowball with both hands, determined. Remove the two teenagers.",
    "more": "The boy gives the giant snowball one hard push and watches it go.",
    "say": "So Milo built one snowball. A really, really big one.",
-   "sfx": "snow rolling and rumbling louder"},
-  {"shot": "Remove the small boy completely. Only the two teenagers sitting in a collapsed pile of snow, completely covered in snow, looking stunned.",
+   "sfx": "snow rolling and rumbling louder"
+  },
+  {
+   "shot": "Remove the small boy with the red beanie completely. Keep only the two tall teenagers in black puffer jackets and grey beanies, sitting in a collapsed pile of snow, covered in snow and stunned. No child, no red hats.",
    "more": "The two teenagers wipe snow off their faces and look at each other, annoyed.",
    "say": "Their wall never stood a chance. Neither did they.",
-   "sfx": "huge comedic snow crash, poof"},
-  {"shot": "Close-up of the small boy in the red beanie reading a folded paper note beside the mailbox, looking worried. The camera pushes in slowly.",
+   "sfx": "huge comedic snow crash, poof",
+   "from_reference": true
+  },
+  {
+   "shot": "Close-up of the small boy in the red beanie reading a folded paper note beside the mailbox, looking worried. The camera pushes in slowly.",
    "say": "Then he found a note: the frozen pond. Tomorrow. Come alone.",
-   "sfx": "paper unfolding, ominous low drum hit"}
+   "sfx": "paper unfolding, ominous low drum hit"
+  }
  ]
 }
