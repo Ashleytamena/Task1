@@ -4,3 +4,5 @@ work/*/list.txt
 work/*/[A-Z]*.mp4
 __pycache__/
 work/*/key*.png
+work/*/*_last.png
+work/*/location.png
