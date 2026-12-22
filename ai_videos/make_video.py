@@ -47,7 +47,14 @@ for i, prompt in enumerate(story['scenes'], 1):
                 r, _ = kc.predict(handle_file(ref), story['keep'] + ' Change the scene: ' + prompt + ' ' + story['style'],
                                   0, True, 2.5, 20, api_name='/infer')
             except Exception as e:
-                print(f'key frame {i} failed: {e}'); break
+                # Kontext unavailable: draw the key frame from text with FLUX schnell (same outfits, faces may vary)
+                print(f'key frame {i}: Kontext failed ({str(e)[:60]}), using FLUX text instead')
+                try:
+                    fc = Client('black-forest-labs/FLUX.1-schnell', verbose=False, token=PH)
+                    r, _ = fc.predict('Photorealistic cinematic vertical photo. ' + story.get('cast', '') + ' ' + prompt + ' ' + story['style'],
+                                      0, False, 576, 1024, 4, api_name='/infer')
+                except Exception as e2:
+                    print(f'key frame {i} failed: {e2}'); break
             run('ffmpeg', '-y', '-v', 'error', '-i', r['path'] if isinstance(r, dict) else r, '-vf',
                 'scale=576:1024:force_original_aspect_ratio=increase,crop=576:1024', src)
     elif i > 1 and not os.path.exists(src):

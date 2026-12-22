@@ -36,5 +36,6 @@
  "end_text": "This isn't over... Part 2 next",
  "keyframes": true,
  "keep": "Keep the same small boy with the red beanie, green puffer jacket and blue scarf, and the same two teenage bullies in black puffer jackets and grey beanies, with exactly the same faces and clothes. Show only the characters the new scene mentions. No dogs or other animals unless the scene mentions them.",
- "reference": "snow_kid/reference.png"
+ "reference": "snow_kid/reference.png",
+ "cast": "Characters: the boy is a small 9-year-old with a round face, a red knit beanie, a green puffer jacket, blue scarf and jeans; the bullies are two teenage boys about 15, one tall and broad, one skinny, both in black puffer jackets and grey beanies."
 }
