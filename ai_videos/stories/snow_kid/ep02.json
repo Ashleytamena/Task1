@@ -43,7 +43,8 @@
    "more": "The two teenagers wipe snow off their faces and look at each other, annoyed.",
    "say": "Their wall never stood a chance. Neither did they.",
    "sfx": "huge comedic snow crash, poof",
-   "from_reference": true
+   "from_reference": true,
+   "sfx_at": 2.8
   },
   {
    "shot": "Close-up of the small boy in the red beanie reading a folded paper note beside the mailbox, looking worried. The camera pushes in slowly.",
