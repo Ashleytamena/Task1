@@ -1,0 +1,55 @@
+{
+ "name": "Snow_Kid_Part_4",
+ "hook": "Snow Kid Part 4: Who took the red hat?",
+ "end_text": "Is that his house key? Part 5 next",
+ "reference": "reference.png",
+ "cast": "The boy is a small 9-year-old in a green puffer jacket and blue scarf. The bullies are two teenagers in black puffer jackets and grey beanies.",
+ "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, steady camera, snowy suburban backyard with a wooden fence, sunny winter morning.",
+ "location": "Move everyone to a snowy suburban backyard with a wooden fence on a sunny winter morning, with footprints in the snow. The boy has no hat.",
+ "beats": [
+  {
+   "shot": "Take the red hat off the boy. Only the small boy, bareheaded with messy short brown hair and no hat at all, green puffer jacket, blue scarf, looking sad in the snowy backyard. Remove the two teenagers completely.",
+   "say": "Milo's lucky hat was gone. And it didn't walk off by itself.",
+   "sfx": "quiet wind, sad soft piano note",
+   "more": "The boy looks down at the snow and frowns."
+  },
+  {
+   "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets. The skinny one wears a bright red knit beanie with a pom pom and strikes a proud pose, the other wears a dark grey beanie and laughs.",
+   "say": "Then he saw it. On Dex's head.",
+   "sfx": "teenagers laughing mockingly",
+   "more": "The skinny teenager pats the red beanie on his head and grins.",
+   "from_reference": true
+  },
+  {
+   "shot": "Close-up of the small boy, bareheaded with messy short brown hair and no hat at all, green puffer jacket, blue scarf, crouching to study footprints in the snow, focused like a detective.",
+   "say": "So Milo followed the footprints.",
+   "sfx": "footsteps crunching on snow, sneaky pizzicato",
+   "more": "The boy looks up with a determined face."
+  },
+  {
+   "shot": "Only the small boy, bareheaded with messy short brown hair and no hat at all, green puffer jacket, blue scarf, holding a second red knit beanie and a small paper packet of white powder labelled nothing, grinning mischievously.",
+   "say": "He had a second hat. And one packet of itching powder.",
+   "sfx": "paper packet rustle, mischievous chime",
+   "more": "The boy sprinkles the powder into the hat and smiles slyly."
+  },
+  {
+   "shot": "Only the small boy, bareheaded with messy short brown hair and no hat at all, green puffer jacket, blue scarf, tiptoeing beside a wooden garden bench where a red knit beanie lies in the snow, reaching to swap it, finger on his lips.",
+   "say": "When Dex set it down, Milo made the swap.",
+   "sfx": "sneaky tiptoe, soft whoosh",
+   "more": "The boy creeps away holding his own hat, smiling."
+  },
+  {
+   "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets. The skinny one wears a red knit beanie and frantically scratches his head with both hands, face screwed up, the other stares at him confused.",
+   "say": "Ten seconds later, Dex could not stop scratching.",
+   "sfx": "frantic scratching, comedic yelp",
+   "more": "The skinny teenager scratches wildly and hops around while the other backs away.",
+   "from_reference": true
+  },
+  {
+   "shot": "Remove the small boy completely. Close-up of one tall teenager in a black puffer jacket and dark grey beanie holding up a small brass house key on a keychain and smirking darkly.",
+   "say": "But Brick had found something too. Milo's house key.",
+   "sfx": "keys jingling, ominous low drum hit",
+   "from_reference": true
+  }
+ ]
+}
