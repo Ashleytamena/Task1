@@ -1,0 +1,16 @@
+{
+ "series": "Pizza Girl",
+ "parts": 5,
+ "cast": {
+  "Riley": "an adult woman in her mid-20s, pizza delivery rider with long red braids, black cap, orange puffer jacket, black jeans, white sneakers, black electric scooter with a delivery bag",
+  "Vince": "an adult man about 35 with a short beard, grey beanie, denim jacket over a dark hoodie",
+  "Moe": "an adult man about 30, grey beanie, denim jacket over a dark hoodie"
+ },
+ "episodes": [
+  {"n": 1, "title": "The Fake Order", "outline": "A big late-night order leads Riley to an empty warehouse: it is Vince and Moe, wanting payback for the shopping cart. They take the pizzas. She had filled the top box with extra-hot ghost pepper sauce; they take a bite. Cliffhanger: on her receipt, a message from the next customer: I know who they work for."},
+  {"n": 2, "title": "The Mystery Customer", "outline": "An elegant older woman in a black coat says the thieves work for a boss who is stealing scooters from riders. She gives Riley a tracker. Riley hides it in a pizza box. Cliffhanger: the tracker stops right outside Riley's own door."},
+  {"n": 3, "title": "At The Door", "outline": "Vince and Moe wait at her apartment door. Riley outsmarts them with a decoy delivery bag and a flour-filled box, then follows them on her scooter. Cliffhanger: they lead her to a warehouse full of stolen scooters."},
+  {"n": 4, "title": "The Warehouse", "outline": "Riley sneaks in, photographs the stolen scooters and messages every delivery rider in town. Cliffhanger: the boss turns around and it is the elegant woman."},
+  {"n": 5, "title": "The Last Delivery", "outline": "Finale. The boss offers Riley money to stay quiet. Dozens of delivery riders arrive, police take the gang away, the riders get their scooters back and Riley eats her own pizza. The End."}
+ ]
+}
