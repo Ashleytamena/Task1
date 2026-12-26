@@ -14,8 +14,8 @@
    "more": "The boy pulls the handle again and shivers, hugging himself."
   },
   {
-   "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets and dark grey beanies, no red hat, standing inside a lit house looking out through the window beside the front door, laughing and dangling a brass key.",
-   "say": "Inside, they laughed and waved his own key at him.",
+   "shot": "Remove the small boy completely. Exactly two tall teenagers, BOTH wearing dark grey beanies and black puffer jackets, stand inside a lit house behind the window, laughing and dangling a brass key. No red hats anywhere.",
+   "say": "They thought it was hilarious. They had his key.",
    "sfx": "muffled laughter, keys jingling",
    "more": "The teenagers point and laugh behind the glass.",
    "from_reference": true
@@ -27,10 +27,10 @@
    "more": "The boy kneels and pushes the dog flap open with his hand, grinning."
   },
   {
-   "shot": "Only the small boy in the red beanie and green puffer jacket crawling head first through the dog flap of the front door, only his upper body visible, determined face. No other people.",
+   "shot": "Low close-up of the bottom of the wooden front door with a large square pet flap swung open. The small boy in the red beanie is halfway through the hole in the door on his hands and knees: his head and shoulders stick into the doorway, framed by the pet flap. No other people.",
    "say": "Quiet as a mouse, Milo squeezed inside.",
    "sfx": "soft squeak, rustling jacket",
-   "more": "The boy wriggles forward through the flap."
+   "more": "The boy crawls forward through the square opening in the door."
   },
   {
    "shot": "Only the small boy in the red beanie and green puffer jacket pouring water from a red bucket onto the porch step outside the front door, grinning, water glistening as ice.",
@@ -40,7 +40,7 @@
   },
   {
    "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets and dark grey beanies, no red hat, both fallen flat on their backs on the icy porch with legs in the air and shocked faces, a brass key flying above them.",
-   "say": "They ran out to find him. Big mistake.",
+   "say": "Then they came up the steps to find him. Big mistake.",
    "sfx": "comedic slip whistle, two heavy thuds",
    "more": "The teenagers flail their arms and slide across the ice.",
    "from_reference": true
