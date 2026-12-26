@@ -1,0 +1,54 @@
+{
+ "name": "Snow_Kid_Part_5",
+ "hook": "Snow Kid Part 5: They locked him out!",
+ "end_text": "She saw EVERYTHING... Part 6 next",
+ "reference": "reference.png",
+ "cast": "The boy is a small 9-year-old in a red knit beanie, green puffer jacket and blue scarf. The bullies are two teenagers in black puffer jackets and dark grey beanies, no red hat.",
+ "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, steady camera, front porch of a small house with a wooden front door with a dog flap, snowy evening with a warm porch light.",
+ "location": "Move everyone to the snowy front porch of a small house with a wooden front door that has a small dog flap at the bottom, evening, warm porch light.",
+ "beats": [
+  {
+   "shot": "Only the small boy in the red beanie and green puffer jacket standing in front of the closed front door, trying the door handle, looking worried. Remove the two teenagers completely.",
+   "say": "Brick used the key. And locked Milo out in the cold.",
+   "sfx": "door handle rattling, icy wind",
+   "more": "The boy pulls the handle again and shivers, hugging himself."
+  },
+  {
+   "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets and dark grey beanies, no red hat, standing inside a lit house looking out through the window beside the front door, laughing and dangling a brass key.",
+   "say": "Inside, they laughed and waved his own key at him.",
+   "sfx": "muffled laughter, keys jingling",
+   "more": "The teenagers point and laugh behind the glass.",
+   "from_reference": true
+  },
+  {
+   "shot": "Close-up of the small boy in the red beanie and green puffer jacket looking down at the small dog flap at the bottom of the door, a clever smile spreading across his face.",
+   "say": "But they forgot one thing. The dog door.",
+   "sfx": "mischievous pizzicato, chime",
+   "more": "The boy kneels and pushes the dog flap open with his hand, grinning."
+  },
+  {
+   "shot": "Only the small boy in the red beanie and green puffer jacket crawling head first through the dog flap of the front door, only his upper body visible, determined face. No other people.",
+   "say": "Quiet as a mouse, Milo squeezed inside.",
+   "sfx": "soft squeak, rustling jacket",
+   "more": "The boy wriggles forward through the flap."
+  },
+  {
+   "shot": "Only the small boy in the red beanie and green puffer jacket pouring water from a red bucket onto the porch step outside the front door, grinning, water glistening as ice.",
+   "say": "Then he poured water on the step. It froze in seconds.",
+   "sfx": "water pouring, crackling frost",
+   "more": "The boy sets the bucket down, rubs his hands and hides behind the door."
+  },
+  {
+   "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets and dark grey beanies, no red hat, both fallen flat on their backs on the icy porch with legs in the air and shocked faces, a brass key flying above them.",
+   "say": "They ran out to find him. Big mistake.",
+   "sfx": "comedic slip whistle, two heavy thuds",
+   "more": "The teenagers flail their arms and slide across the ice.",
+   "from_reference": true
+  },
+  {
+   "shot": "Remove the two teenagers completely. A little girl about six years old with blonde pigtails and pink pajamas peeks around the front door, holding a teddy bear, with a sly knowing grin. Close-up, the camera pushes in.",
+   "say": "Then a little voice said: I saw everything. I want in.",
+   "sfx": "child giggle, suspenseful low note"
+  }
+ ]
+}
