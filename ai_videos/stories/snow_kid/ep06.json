@@ -1,0 +1,56 @@
+{
+ "name": "Snow_Kid_Part_6",
+ "hook": "Snow Kid Part 6: The finale",
+ "end_text": "The End",
+ "reference": "reference.png",
+ "cast": "The boy is a small 9-year-old in a red knit beanie, green puffer jacket and blue scarf. His little sister has blonde pigtails and a pink puffer jacket. The bullies are two teenagers in black puffer jackets and dark grey beanies, no red hat.",
+ "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, steady camera, snowy park with snowmen and a gentle hill, bright sunny winter day.",
+ "location": "Move everyone to a snowy park with several snowmen and a gentle sledding hill behind, bright sunny winter day.",
+ "beats": [
+  {
+   "shot": "Only the small boy in the red beanie and green puffer jacket and a little girl about six with blonde pigtails and a pink puffer jacket side by side building a snowman, smiling at each other. Remove the two teenagers completely.",
+   "say": "Milo had a new partner. And she had a plan.",
+   "sfx": "snow packing, playful pizzicato",
+   "more": "The boy and girl pat snow onto the snowman and giggle."
+  },
+  {
+   "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets and dark grey beanies, no red hat, walking into the park past the snowmen with sneaky mean grins.",
+   "say": "Brick and Dex could not resist a row of snowmen.",
+   "sfx": "footsteps crunching, sneaky bass",
+   "more": "The teenagers walk forward rubbing their gloved hands together.",
+   "from_reference": true
+  },
+  {
+   "shot": "Only the small boy in the red beanie and green puffer jacket and a little girl about six with blonde pigtails and a pink puffer jacket peeking out from behind a large snowman, finger on lips, mischievous eyes. No other people.",
+   "say": "Behind the biggest one, they waited.",
+   "sfx": "quiet suspense shimmer",
+   "more": "The girl covers her mouth to hold in a laugh."
+  },
+  {
+   "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets and dark grey beanies, no red hat, sitting stuck waist deep in a snowdrift, shocked and then embarrassed.",
+   "say": "One wrong step. Straight into the deepest drift in the park.",
+   "sfx": "big soft whump, comedic brass",
+   "more": "The teenagers struggle and tug but cannot get out, looking around for help.",
+   "from_reference": true
+  },
+  {
+   "shot": "Only the small boy in the red beanie and green puffer jacket holding out both mittened hands to help, with a kind warm smile. No other people.",
+   "say": "Milo could have left them there. He didn't.",
+   "sfx": "warm strings, soft chime",
+   "more": "The boy leans back as if pulling hard, then smiles."
+  },
+  {
+   "shot": "Remove the small boy completely. Only two tall teenagers in black puffer jackets and dark grey beanies, no red hat, standing covered in snow, sheepish and smiling, one holding out the rope of a wooden sled.",
+   "say": "Brick said sorry. And gave the sled back for good.",
+   "sfx": "sled scraping on snow, gentle music box",
+   "more": "The teenager pushes the sled rope forward and nods.",
+   "from_reference": true
+  },
+  {
+   "shot": "Only the small boy in the red beanie and green puffer jacket and a little girl about six with blonde pigtails and a pink puffer jacket riding a wooden sled together down the snowy hill, laughing with joy, snow spraying. No other people.",
+   "say": "Best winter ever. Even the bullies thought so.",
+   "sfx": "happy laughter, sled whoosh",
+   "more": "The sled glides toward the camera as the children laugh."
+  }
+ ]
+}
