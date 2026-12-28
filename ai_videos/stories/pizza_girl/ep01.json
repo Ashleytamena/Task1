@@ -1,0 +1,55 @@
+{
+ "name": "Pizza_Girl_Part_1",
+ "hook": "Pizza Girl Part 1: The fake order",
+ "end_text": "Who sent that message? Part 2 next",
+ "reference": "reference.png",
+ "cast": "Riley is an adult woman in her mid-20s with long red braids, black cap, orange puffer jacket, black jeans and white sneakers. The thieves are two adult men with beards, grey beanies and blue denim jackets over dark hoodies.",
+ "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, steady camera, large empty warehouse at night with hanging lamps.",
+ "location": "Move everyone into a large empty warehouse at night with hanging lamps, wooden crates and a big metal door.",
+ "beats": [
+  {
+   "shot": "Only the adult woman with long red braids, black cap and orange puffer jacket riding up on her black electric scooter with a tall stack of pizza boxes in her delivery bag, looking around the empty warehouse. Remove both men completely.",
+   "say": "Ten pizzas. Midnight. An empty warehouse. Riley should have known.",
+   "sfx": "scooter motor, echoing footsteps, eerie hum",
+   "more": "The woman steps off the scooter and looks around suspiciously."
+  },
+  {
+   "shot": "Remove the woman in the orange jacket completely. Only two adult men with beards, grey beanies and blue denim jackets over dark hoodies, stepping out from behind wooden crates with smug grins and folded arms.",
+   "say": "It was Vince and Moe. And they had not forgotten the shopping cart.",
+   "sfx": "heavy footsteps, low menacing bass",
+   "more": "The two men walk slowly forward, smirking.",
+   "from_reference": true
+  },
+  {
+   "shot": "Only the adult woman with long red braids, black cap and orange puffer jacket, close-up, holding the stack of pizza boxes, calm with a tiny knowing smile. No other people.",
+   "say": "They wanted the pizza. Riley said: sure. Help yourselves.",
+   "sfx": "sneaky pizzicato, soft chime",
+   "more": "The woman holds out the pizza boxes and raises one eyebrow."
+  },
+  {
+   "shot": "Remove the woman in the orange jacket completely. Only two adult men with beards, grey beanies and blue denim jackets over dark hoodies, each greedily taking a big bite from a slice of pizza covered in red sauce, standing next to open pizza boxes on a crate.",
+   "say": "What they didn't know: ghost pepper. The entire bottle.",
+   "sfx": "cardboard opening, big crunchy bite",
+   "more": "The two men chew happily and nod to each other.",
+   "from_reference": true
+  },
+  {
+   "shot": "Remove the woman in the orange jacket completely. Only two adult men with beards, grey beanies and blue denim jackets over dark hoodies, red faced and sweating, mouths wide open, frantically fanning their tongues with both hands in comic panic.",
+   "say": "Three. Two. One.",
+   "sfx": "comedic steam whistle, coughing and yelping",
+   "more": "The two men hop around fanning their mouths.",
+   "from_reference": true
+  },
+  {
+   "shot": "Only the adult woman with long red braids, black cap and orange puffer jacket sitting on her black electric scooter, laughing and waving goodbye. No other people.",
+   "say": "Riley was gone before they found any water.",
+   "sfx": "scooter zipping away, cheerful whistle",
+   "more": "The woman waves, grips the handlebars and rides forward."
+  },
+  {
+   "shot": "Only the adult woman with long red braids, black cap and orange puffer jacket, extreme close-up of her face lit by the glow of a smartphone she holds, eyes widening in shock. The phone screen faces away from the camera. No other people.",
+   "say": "Then her phone buzzed. The next customer wrote: I know who they work for.",
+   "sfx": "phone buzz, ominous low drum hit"
+  }
+ ]
+}
