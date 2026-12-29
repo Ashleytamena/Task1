@@ -1,0 +1,55 @@
+{
+ "name": "Pizza_Girl_Part_2",
+ "hook": "Pizza Girl Part 2: The mystery customer",
+ "end_text": "It's at HER door! Part 3 next",
+ "reference": "reference.png",
+ "cast": "Riley is an adult woman in her mid-20s with long red braids, black cap, orange puffer jacket, black jeans and white sneakers. The customer is an elegant woman of about sixty with silver hair in a neat bun, a long black wool coat and red lipstick.",
+ "style": "Vertical 9:16, photorealistic, cinematic, sharp focus, steady camera, cosy empty late night diner with red booths, warm lamps and rain on the windows.",
+ "location": "Move everyone into a cosy empty late night diner with red booths, warm lamps and rain on the windows.",
+ "beats": [
+  {
+   "shot": "Remove both men completely. Only the adult woman with long red braids, black cap and orange puffer jacket walking into the diner holding one pizza box, looking around cautiously.",
+   "say": "The address was a diner. Only one customer was waiting.",
+   "sfx": "door bell chime, rain",
+   "more": "The woman walks slowly forward and looks to the side."
+  },
+  {
+   "shot": "Remove the woman in the orange jacket completely. Remove both men completely. Only an elegant woman of about sixty with silver hair in a neat bun, a long black wool coat and red lipstick, sitting alone in a red booth with a cup of coffee, looking calmly at the camera.",
+   "say": "An elegant woman. And she already knew Riley's name.",
+   "sfx": "clock ticking, low piano note",
+   "more": "The older woman sets down her cup and gestures to the seat across from her.",
+   "from_reference": true
+  },
+  {
+   "shot": "Remove both men completely. Only the adult woman with long red braids, black cap and orange puffer jacket sitting in a red booth, leaning forward, listening with a serious worried frown.",
+   "say": "Vince and Moe work for a boss. A boss who steals riders' scooters.",
+   "sfx": "tense low strings",
+   "more": "The woman frowns deeper and shakes her head slowly."
+  },
+  {
+   "shot": "Remove the woman in the orange jacket completely. Remove both men completely. Close-up of the hands and face of an elegant woman of about sixty with silver hair in a neat bun, a long black wool coat and red lipstick, holding up a tiny round black tracking device between two fingers with a mysterious smile.",
+   "say": "She slid a tiny tracker across the table. Catch them, she said.",
+   "sfx": "small metallic click, mysterious chime",
+   "more": "The older woman places the small device on the table and slides it forward.",
+   "from_reference": true
+  },
+  {
+   "shot": "Remove both men completely. Only the adult woman with long red braids, black cap and orange puffer jacket at the diner table carefully hiding a tiny black device inside an empty pizza box, with a sly smile.",
+   "say": "So Riley hid it in a pizza box and left it where thieves would look.",
+   "sfx": "cardboard rustle, sneaky pizzicato",
+   "more": "The woman closes the box lid and taps it twice."
+  },
+  {
+   "shot": "Remove the woman in the orange jacket completely. Only two adult men with beards, grey beanies and blue denim jackets, standing outside the diner window in the rain, grinning, one holding the pizza box.",
+   "say": "They took the bait in under five minutes.",
+   "sfx": "rain, gruff chuckle",
+   "more": "The two men hurry away past the rain streaked window.",
+   "from_reference": true
+  },
+  {
+   "shot": "Remove both men completely. Extreme close-up of the face of the adult woman with long red braids, black cap and orange puffer jacket lit by a smartphone, eyes wide in fear. The phone screen faces away from the camera.",
+   "say": "Then the tracker stopped moving. Right outside Riley's own front door.",
+   "sfx": "phone beep, heartbeat, ominous drum hit"
+  }
+ ]
+}
